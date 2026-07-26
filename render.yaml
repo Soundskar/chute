@@ -1,0 +1,14 @@
+# Render deployment config for Chute (free tier).
+# 1. Push these files to a GitHub repo.
+# 2. On render.com: New + → Blueprint → pick the repo. Render reads this file.
+# 3. It builds, then gives you an https URL (WebSockets + HTTPS included free).
+#
+# Note: free instances sleep after ~15 min idle and take ~30s to wake on the
+# next visit. Fine for personal use; upgrade the plan to keep it always-on.
+services:
+  - type: web
+    name: chute
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT
