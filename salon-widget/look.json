@@ -1,0 +1,15 @@
+{
+  "level": 2,
+  "use": "office",
+  "core": "which step of the salon prompt pack is next, how many of 14 are done (fact sheet, master prompt, 12 modules), a tick per step, a link to open each prompt, a reset",
+  "asked": "",
+  "theme": false,
+  "build": "tasks",
+  "things": ["eyeshadow palette pans", "lipstick bullet", "appointment card", "makeup brush roll", "compact mirror", "bridal bindi row"],
+  "ideas": [
+    {"name": "Eyeshadow palette", "body": "a palette of 12 round pans in 2 rows of 6 on a deep maroon ground; done pans filled in rose-gold, open pans a soft maroon tint", "holds": "each pan is one module, filled when done; the count and next step sit above the pans", "detail": "no mirror, no brand, no shine", "own": false, "ground": "#5A0E1F #F0A43A #F6D7DC #FFFFFF / dark #2A0710", "type": "default", "rows": "an empty ring or a check, the step name, a short label under it", "fit": 5, "calm": false},
+    {"name": "Appointment card", "body": "a white booking card with a maroon left stub; the next step written like a booked slot", "holds": "the stub holds the count, the card holds the next step name and a Done button", "detail": "no clock or calendar grid", "own": false, "ground": "#FFFFFF #6A0F22 #F5E0DB / dark #1C0D10", "type": "default", "rows": "step name with a slot-like label", "fit": 4, "calm": false},
+    {"name": "Lipstick rise", "body": "a tall lipstick bullet at the left that rises with the share done, on blush ground", "holds": "the bullet height is the share done; the right side names the next step", "detail": "no case, no logo", "own": false, "ground": "#F6E3E0 #B3122E #3A0A14 / dark #22090F", "type": "rounded", "rows": "plain rows with ticks", "fit": 3, "calm": false},
+    {"name": "Plain checklist", "body": "white card, dark ink, gray labels, one maroon accent for ticks and the progress bar", "holds": "big count at top, next step under it, list of steps", "detail": "no picture", "own": false, "ground": "#FFFFFF #1D1214 #6A0F22 / dark #161012", "type": "default", "rows": "ring or check, name, one gray meta line", "fit": 4, "calm": true}
+  ]
+}
