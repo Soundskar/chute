@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: critique-bakery-growth-prompt
+expected_outcome: |
+  The reply scores or lists the prompt's gaps (no business facts, no numeric goal, no budget, no
+  diagnosis step, no output format, no local or UK fit, no compliance or freshness), says what the
+  prompt does well, and delivers a rewritten pack tailored to a Leeds bakery: a fact sheet, a master
+  prompt with phases, and focused follow-up prompts, using pounds and UK context.

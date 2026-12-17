@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: partial-fact-sheet-dental-clinic
+expected_outcome: |
+  The reply reflects specific observations from the sheet, answers both embedded questions properly
+  (an Invisalign consult-to-start process, and texting rules for a US health provider such as consent,
+  TCPA and HIPAA considerations), shows how to fill the blanks, asks a short round of numbered questions
+  with options, and puts a dollar value or arithmetic on at least one leak such as no-shows.
